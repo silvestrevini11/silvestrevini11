@@ -86,5 +86,20 @@ Atualmente, estou buscando minha primeira oportunidade profissional e continuo d
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
 />
 
+## Projetos em destaque
+
+### Zubbo - Aplicativo de Encontros Esportivos
+
+Projeto desenvolvido em equipe como Trabalho de Conclusão de Curso da ETEC.
+
+Plataforma voltada à organização de encontros esportivos, conexão entre usuários e localização de espaços para atividades físicas.
+
+🔗 [Acessar projeto](https://github.com/silvestrevini11/Zubbo-App)
+
+## Formação e cursos
+
+- Técnico em Desenvolvimento de Sistemas - ETEC
+- Power BI e Análise de Dados com IA - SENAI
+- ServiceNow Certified System Administrator (CSA)
 </div>
 
