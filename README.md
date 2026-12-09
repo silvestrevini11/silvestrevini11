@@ -21,7 +21,7 @@
 
 ###
 
-<p data-importer="text" align="left">Tenho 17 anos e estou construindo minha jornada na programação, desenvolvendo projetos e aprimorando minhas habilidades em desenvolvimento web, bancos de dados e versionamento de código.<br><br>MDurante minha formação, participei de projetos acadêmicos envolvendo pesquisa, planejamento, desenvolvimento de aplicações e trabalho em equipe.
+<p data-importer="text" align="left">Tenho 18 anos e estou construindo minha jornada na programação, desenvolvendo projetos e aprimorando minhas habilidades em desenvolvimento web, bancos de dados e versionamento de código.<br><br>Durante minha formação, participei de projetos acadêmicos envolvendo pesquisa, planejamento, desenvolvimento de aplicações e trabalho em equipe.
 Atualmente, estou buscando minha primeira oportunidade profissional e continuo desenvolvendo meus conhecimentos.<br><br>"Tudo quanto fizerem, façam de todo o coração, como para o Senhor e não para os homens." — Colossenses 3:23</p>
 
 ###
@@ -77,5 +77,14 @@ Atualmente, estou buscando minha primeira oportunidade profissional e continuo d
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
 />
+<img 
+    align="left" 
+    alt="C#" 
+    title="C#"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+/>
+
 </div>
 
