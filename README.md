@@ -2,7 +2,7 @@
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=header&reversal=false&text=Bem%20vindo!&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=32&rotate=0&stroke=-&strokeWidth=0&animation=scaleIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=undefined"  />
 </div>
 
-**`Desenvolvedor FullStack`**
+**`Desenvolvedor em formação | Técnico em Desenvolvimento de Sistemas`**
 
 # 👨‍💻​ Vinicius Silvestre
 <div data-importer="socials" align="left">
@@ -85,6 +85,8 @@ Atualmente, estou buscando minha primeira oportunidade profissional e continuo d
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
 />
+
+<br clear="left">
 
 ## Projetos em destaque
 
