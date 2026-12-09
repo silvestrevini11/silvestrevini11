@@ -21,7 +21,8 @@
 
 ###
 
-<p data-importer="text" align="left">Tenho 17 anos e estou construindo minha jornada na programação, desenvolvendo projetos e aprimorando minhas habilidades em desenvolvimento web, bancos de dados e versionamento de código.<br><br>Mais do que escrever código, acredito que cada desafio é uma oportunidade de crescer. Minha inspiração vem da fé em Cristo, buscando viver com propósito, excelência e integridade em tudo o que faço.<br><br>"Tudo quanto fizerem, façam de todo o coração, como para o Senhor e não para os homens." — Colossenses 3:23</p>
+<p data-importer="text" align="left">Tenho 17 anos e estou construindo minha jornada na programação, desenvolvendo projetos e aprimorando minhas habilidades em desenvolvimento web, bancos de dados e versionamento de código.<br><br>MDurante minha formação, participei de projetos acadêmicos envolvendo pesquisa, planejamento, desenvolvimento de aplicações e trabalho em equipe.
+Atualmente, estou buscando minha primeira oportunidade profissional e continuo desenvolvendo meus conhecimentos.<br><br>"Tudo quanto fizerem, façam de todo o coração, como para o Senhor e não para os homens." — Colossenses 3:23</p>
 
 ###
 ---
